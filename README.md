@@ -25,3 +25,11 @@ python tests.py
 - Note éliminatoire : le seuil est 5, comme dans l'énoncé. Une note strictement inférieure à 5 empêche l'admission, même si la moyenne est bonne. Une note de 5 pile est acceptée.
 - Saisie invalide : si l'utilisateur tape du texte (par exemple abc), une note négative ou une note supérieure à 20, le programme affiche un message d'erreur et redemande la note, jusqu'à ce qu'elle soit valide.
 - Arrondi : la moyenne est calculée sans arrondi, puis affichée avec 2 chiffres après la virgule. La mention et la décision utilisent la moyenne exacte, pas la moyenne arrondie.
+
+
+## Ce que j'ai appris
+
+La fonction saisir_note() était un peu difficile à cause de la syntaxe (try/except, les deux-points, l'indentation).
+J'ai appris à utiliser les f-strings et la ligne `if __name__ == "__main__":`.
+Ce qui m'a aidée : tester chaque fonction dans Jupyter avant de la mettre dans le fichier.
+
